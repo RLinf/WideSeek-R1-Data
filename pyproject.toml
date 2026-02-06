@@ -1,0 +1,14 @@
+[project]
+name = "dataset-producer"
+version = "0.1.0"
+description = "WideSeek Training Data Generation Pipeline"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai==1.56.0",
+    "numpy==2.4.0",
+    "pandas",
+    "tqdm==4.67.1",
+    "anthropic",
+    "openai==2.14.0",
+]

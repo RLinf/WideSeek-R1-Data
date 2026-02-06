@@ -1,0 +1,32 @@
+__pycache__/
+output30/
+output/
+logs/
+.DS_Store
+other_code/
+*.pyc
+dataset_producer.log
+large_test.txt
+test_small_demo.py
+test_tmux.py
+test1/
+output_test/
+
+# Python virtual environments (uv, venv, conda)
+.venv/
+venv/
+env/
+.env
+
+# Editor settings
+.vscode/
+.idea/
+remove_space.py
+important_json/
+
+HybridQA/
+
+test_run.py
+
+check_result/check_row_column.py
+check_result/check_match_rate.py
